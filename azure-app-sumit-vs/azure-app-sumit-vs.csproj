@@ -5,6 +5,8 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>azure_app_sumit_vs</RootNamespace>
+    <ApplicationInsightsResourceId>/subscriptions/1a2d5c62-a8f1-4a97-8292-5ede44bafa20/resourceGroups/az-group-rg2/providers/microsoft.insights/components/az-webapp-sumit-vs2026</ApplicationInsightsResourceId>
+    <UserSecretsId>5fa37bbe-3ced-4576-9d77-3dc2ef67400f</UserSecretsId>
   </PropertyGroup>
 
 </Project>
